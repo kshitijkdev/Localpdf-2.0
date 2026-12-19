@@ -203,3 +203,7 @@ $('form').onsubmit=async e=>{
   finally{job=null;busy(false)}
 }
 sidebar(select)
+
+if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{
+  status.textContent='Offline installation unavailable. Keep this tab open.'
+})
