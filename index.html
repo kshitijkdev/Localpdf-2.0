@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141416"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' blob: data:; connect-src 'self' http://127.0.0.1:11434; object-src 'none'; base-uri 'none'">
+<title>LocalPDF · Private PDF toolkit</title><link rel="stylesheet" href="./style.css"><link rel="manifest" href="./manifest.webmanifest">
+<script defer src="./pdf-lib.min.js"></script><script type="module" src="./app.js"></script></head>
+<body><aside><header><img src="icon.svg" width="32" alt="">Local<span>PDF</span><small>2.0</small></header>
+<input id="search" type="search" placeholder="Search tools…" aria-label="Search tools"><nav></nav></aside>
+<main><div class="bar"><button id="menu">☰ Tools</button><span id="category"></span><small>●  Local processing</small><button id="theme" aria-label="Toggle light mode">◐</button></div>
+<section><h1></h1><p id="hint"></p>
+<form><fieldset><label id="drop"><strong>＋ Select files</strong> or drop them here<input type="file" id="picker" hidden></label>
+<div id="queue"></div><div id="settings"></div>
+<div id="preview" hidden><div class="bar"><button type="button" id="prev">←</button><span id="counter"></span><button type="button" id="next">→</button><button type="button" id="undo">Undo</button><button type="button" id="redo">Redo</button></div>
+<canvas aria-label="Page preview"></canvas></div>
+<button class="primary" id="run">Process</button></fieldset><button type="button" hidden id="cancel">Cancel</button></form>
+<p role="status" id="status"></p><div id="result"></div></section></main></body></html>
